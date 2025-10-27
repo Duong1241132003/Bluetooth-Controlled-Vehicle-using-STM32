@@ -1,0 +1,27 @@
+--cpu Cortex-M3
+"xedieukhien\startup_stm32f103xb.o"
+"xedieukhien\main.o"
+"xedieukhien\stm32f1xx_it.o"
+"xedieukhien\stm32f1xx_hal_msp.o"
+"xedieukhien\stm32f1xx_hal_gpio_ex.o"
+"xedieukhien\stm32f1xx_hal_tim.o"
+"xedieukhien\stm32f1xx_hal_tim_ex.o"
+"xedieukhien\stm32f1xx_hal.o"
+"xedieukhien\stm32f1xx_hal_rcc.o"
+"xedieukhien\stm32f1xx_hal_rcc_ex.o"
+"xedieukhien\stm32f1xx_hal_gpio.o"
+"xedieukhien\stm32f1xx_hal_dma.o"
+"xedieukhien\stm32f1xx_hal_cortex.o"
+"xedieukhien\stm32f1xx_hal_pwr.o"
+"xedieukhien\stm32f1xx_hal_flash.o"
+"xedieukhien\stm32f1xx_hal_flash_ex.o"
+"xedieukhien\stm32f1xx_hal_exti.o"
+"xedieukhien\stm32f1xx_hal_uart.o"
+"xedieukhien\system_stm32f1xx.o"
+"xedieukhien\motor.o"
+"xedieukhien\pwm.o"
+"xedieukhien\car.o"
+--strict --scatter "xedieukhien\xedieukhien.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "xedieukhien.map" -o xedieukhien\xedieukhien.axf
